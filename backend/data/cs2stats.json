@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T01:15:28.337Z",
+  "lastUpdated": "2026-12-12T16:35:03.741Z",
   "players": [
     {
       "nickname": "NhanHoang",
@@ -29,7 +29,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-12T01:13:29.280Z"
+      "scrapedAt": "2026-12-12T16:33:08.521Z"
     },
     {
       "nickname": "Roab",
@@ -59,7 +59,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-12T01:13:52.985Z"
+      "scrapedAt": "2026-12-12T16:33:31.473Z"
     },
     {
       "nickname": "YenOi",
@@ -89,7 +89,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-12T01:14:16.277Z"
+      "scrapedAt": "2026-12-12T16:33:53.981Z"
     },
     {
       "nickname": "LocMaster",
@@ -119,7 +119,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-12T01:14:39.842Z"
+      "scrapedAt": "2026-12-12T16:34:16.344Z"
     },
     {
       "nickname": "TuanKitt",
@@ -149,7 +149,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-12T01:15:02.946Z"
+      "scrapedAt": "2026-12-12T16:34:38.830Z"
     },
     {
       "nickname": "XunWon",
@@ -179,7 +179,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-12T01:15:26.221Z"
+      "scrapedAt": "2026-12-12T16:35:01.664Z"
     }
   ]
 }
