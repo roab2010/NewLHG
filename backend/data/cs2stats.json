@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T07:49:00.132Z",
+  "lastUpdated": "2026-12-18T14:47:23.703Z",
   "players": [
     {
       "nickname": "NhanHoang",
@@ -29,7 +29,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-18T07:46:59.749Z"
+      "scrapedAt": "2026-12-18T14:42:22.872Z"
     },
     {
       "nickname": "Roab",
@@ -59,7 +59,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-18T07:47:23.884Z"
+      "scrapedAt": "2026-12-18T14:42:46.086Z"
     },
     {
       "nickname": "YenOi",
@@ -89,7 +89,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-18T07:47:47.571Z"
+      "scrapedAt": "2026-12-18T14:43:14.913Z"
     },
     {
       "nickname": "LocMaster",
@@ -98,28 +98,8 @@
       "color": "#EF4444",
       "steamProfile": "https://steamcommunity.com/profiles/76561199229851727",
       "csstatsUrl": "https://csstats.gg/player/76561199229851727",
-      "playerName": "",
-      "avatar": "",
-      "currentRank": null,
-      "currentRankBg": null,
-      "bestRank": null,
-      "bestRankBg": null,
-      "kd": null,
-      "rating": null,
-      "winRate": null,
-      "hsPercent": null,
-      "adr": null,
-      "kills": null,
-      "deaths": null,
-      "assists": null,
-      "headshots": null,
-      "played": null,
-      "won": null,
-      "lost": null,
-      "tied": null,
-      "damage": null,
-      "rounds": null,
-      "scrapedAt": "2026-12-18T07:48:11.056Z"
+      "error": "Runtime.callFunctionOn timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed.",
+      "scrapedAt": "2026-12-18T14:46:35.431Z"
     },
     {
       "nickname": "TuanKitt",
@@ -149,7 +129,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-18T07:48:34.472Z"
+      "scrapedAt": "2026-12-18T14:46:58.459Z"
     },
     {
       "nickname": "XunWon",
@@ -179,7 +159,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-18T07:48:58.023Z"
+      "scrapedAt": "2026-12-18T14:47:21.611Z"
     }
   ]
 }
