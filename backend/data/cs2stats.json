@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T07:40:20.263Z",
+  "lastUpdated": "2026-12-30T15:49:42.341Z",
   "players": [
     {
       "nickname": "NhanHoang",
@@ -29,7 +29,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-30T07:38:35.911Z"
+      "scrapedAt": "2026-12-30T15:47:46.366Z"
     },
     {
       "nickname": "Roab",
@@ -40,10 +40,10 @@
       "csstatsUrl": "https://csstats.gg/player/76561199167690122",
       "playerName": "",
       "avatar": "",
-      "currentRank": "13,177",
-      "currentRankBg": "https://static.csstats.gg/images/ranks/cs2/rating.rare.png",
-      "bestRank": "14,627",
-      "bestRankBg": "https://static.csstats.gg/images/ranks/cs2/rating.rare.png",
+      "currentRank": null,
+      "currentRankBg": null,
+      "bestRank": null,
+      "bestRankBg": null,
       "kd": null,
       "rating": null,
       "winRate": null,
@@ -59,7 +59,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-30T07:38:45.897Z"
+      "scrapedAt": "2026-12-30T15:48:09.242Z"
     },
     {
       "nickname": "YenOi",
@@ -89,7 +89,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-30T07:39:09.315Z"
+      "scrapedAt": "2026-12-30T15:48:31.985Z"
     },
     {
       "nickname": "LocMaster",
@@ -119,7 +119,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-30T07:39:32.895Z"
+      "scrapedAt": "2026-12-30T15:48:54.637Z"
     },
     {
       "nickname": "TuanKitt",
@@ -149,7 +149,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-30T07:39:54.339Z"
+      "scrapedAt": "2026-12-30T15:49:17.476Z"
     },
     {
       "nickname": "XunWon",
@@ -179,7 +179,7 @@
       "tied": null,
       "damage": null,
       "rounds": null,
-      "scrapedAt": "2026-12-30T07:40:18.163Z"
+      "scrapedAt": "2026-12-30T15:49:40.269Z"
     }
   ]
 }
